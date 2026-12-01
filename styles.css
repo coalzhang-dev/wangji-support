@@ -1,0 +1,68 @@
+:root{
+  --paper:#F8F4EA; --card:#FFFDF8; --ink:#25302B; --muted:#6E6A61;
+  --accent:#A83A2A; --line:#E6DECD; --soft:#F1EADA;
+  --green:#3C7A6A; --blue:#3E6FA8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:0 22px 64px}
+header.site{
+  max-width:840px; margin:0 auto; padding:22px 22px 10px;
+  display:flex; align-items:center; gap:12px;
+}
+.logo{width:44px;height:44px;border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(37,48,43,.12)}
+.logo img{width:100%;height:100%;display:block}
+.brand{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-size:19px;font-weight:700;letter-spacing:.01em}
+.brand small{display:block;font:11px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--muted);font-weight:400;letter-spacing:0}
+nav.top{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+nav.top a{font-size:12px;color:var(--muted);padding:7px 10px;border-radius:999px}
+nav.top a.active{background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 11px;font-size:12px;cursor:pointer}
+.hero{padding:38px 0 26px}
+.kicker{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;color:var(--accent);background:rgba(168,58,42,.09);border-radius:999px;padding:5px 10px;letter-spacing:.03em}
+h1{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-size:42px;line-height:1.15;margin:14px 0 10px;letter-spacing:-.02em}
+.lead{font-size:16px;color:var(--muted);max-width:640px;margin:0}
+.meta{font-size:12px;color:var(--muted);margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 8px 24px rgba(37,48,43,.035)}
+.card h2{font-size:18px;margin:0 0 8px;font-family:Georgia,"Songti SC",serif}
+.card h3{font-size:14px;margin:18px 0 4px}
+.card p{margin:6px 0;color:#3a433e}
+.card ul{margin:8px 0 0;padding-left:20px}
+.card li{margin:5px 0}
+.notice{display:flex;gap:10px;align-items:flex-start;background:rgba(60,122,106,.09);border:1px solid rgba(60,122,106,.18);color:#2f5f53;border-radius:14px;padding:12px 14px;font-size:13px;margin:14px 0}
+.notice .dot{width:8px;height:8px;border-radius:50%;background:var(--green);margin-top:7px;flex:none}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.mini{background:var(--soft);border-radius:14px;padding:14px}
+.mini b{display:block;font-size:14px;margin-bottom:2px}
+.mini span{font-size:12px;color:var(--muted)}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:600;font-size:14px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--accent);font-weight:400;font-size:18px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{margin:9px 0 0;color:var(--muted);font-size:13px;line-height:1.8}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;border-radius:12px;padding:10px 16px;font-size:13px;font-weight:600;margin-top:10px}
+.btn:hover{text-decoration:none;opacity:.92}
+.btn.ghost{background:var(--soft);color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:12px}
+.footer{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;font-size:11px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
+.lang-en{display:none !important}
+body.en .lang-en{display:revert !important}
+body.en .lang-zh{display:none !important}
+body.en h1,body.en .brand{font-family:Georgia,"Times New Roman",serif}
+@media(max-width:640px){
+  h1{font-size:32px}.hero{padding-top:24px}.wrap{padding-bottom:44px}
+  header.site{align-items:flex-start}.brand small{max-width:150px}
+  nav.top a{padding:5px 7px}nav.top{gap:2px}
+}
